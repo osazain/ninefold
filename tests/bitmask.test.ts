@@ -1,0 +1,2 @@
+import {describe,it,expect} from "vitest";import{emptyMask,hasBit,withBit,withoutBit,popcount,zobrist}from"../src/engine/bitmask";
+describe("bitmask",()=>{it("sets, clears, and counts bits through 128 positions",()=>{let m=emptyMask();m=withBit(m,99);m=withBit(m,4);expect(hasBit(m,99)).toBe(true);expect(popcount(m)).toBe(2);expect(popcount(withoutBit(m,4))).toBe(1)});it("hash is order independent and turn sensitive",()=>{expect(zobrist([1,2],3)).toBe(zobrist([2,1],3));expect(zobrist([1,2],3)).not.toBe(zobrist([1,2],4))})});

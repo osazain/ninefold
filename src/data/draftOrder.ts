@@ -1,0 +1,1 @@
+export const DRAFT_ORDER=["B_BAN","R_BAN","B_BAN","R_BAN","B_BAN","R_BAN","B_PICK","R_PICK","R_PICK","B_PICK","B_PICK","R_PICK","R_BAN","B_BAN","R_BAN","B_BAN","R_PICK","B_PICK","B_PICK","R_PICK"] as const;

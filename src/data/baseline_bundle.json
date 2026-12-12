@@ -1,0 +1,1778 @@
+{
+  "metadata": {
+    "source": "calibrated_baseline",
+    "schemaVersion": "1.0.0",
+    "patchLabel": "25.S1 Pro Baseline",
+    "description": "Calibrated offline baseline compatible with GRID Esports ingestion schema (not live GRID telemetry)."
+  },
+  "champions": [
+    {
+      "id": 0,
+      "name": "Aatrox",
+      "roleWeights": [
+        0.72,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.35,
+        0.4,
+        0.35,
+        0.4,
+        0.3
+      ],
+      "damageType": "AD",
+      "tags": [
+        "engage",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 1,
+      "name": "Ambessa",
+      "roleWeights": [
+        0.79,
+        0.86,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.45,
+        0.5,
+        0.43,
+        0.52,
+        0.4
+      ],
+      "damageType": "AP",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 2,
+      "name": "Aurora",
+      "roleWeights": [
+        0.86,
+        0.0,
+        0.72,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.55,
+        0.6,
+        0.51,
+        0.64,
+        0.5
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 3,
+      "name": "Ahri",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.86,
+        0.0
+      ],
+      "macroProfile": [
+        0.65,
+        0.7,
+        0.59,
+        0.76,
+        0.6
+      ],
+      "damageType": "AD",
+      "tags": [
+        "control",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 4,
+      "name": "Akali",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.72
+      ],
+      "macroProfile": [
+        0.75,
+        0.8,
+        0.67,
+        0.4,
+        0.7
+      ],
+      "damageType": "AP",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 5,
+      "name": "Alistar",
+      "roleWeights": [
+        0.79,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.85,
+        0.4,
+        0.75,
+        0.52,
+        0.8
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 6,
+      "name": "Aphelios",
+      "roleWeights": [
+        0.0,
+        0.93,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.35,
+        0.5,
+        0.83,
+        0.64,
+        0.3
+      ],
+      "damageType": "AD",
+      "tags": [
+        "engage",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 7,
+      "name": "Ashe",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.79,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.45,
+        0.6,
+        0.35,
+        0.76,
+        0.4
+      ],
+      "damageType": "AP",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 8,
+      "name": "Azir",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.93,
+        0.0
+      ],
+      "macroProfile": [
+        0.55,
+        0.7,
+        0.43,
+        0.4,
+        0.5
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 9,
+      "name": "Bard",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.79
+      ],
+      "macroProfile": [
+        0.65,
+        0.8,
+        0.51,
+        0.52,
+        0.6
+      ],
+      "damageType": "AD",
+      "tags": [
+        "control",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 10,
+      "name": "Blitzcrank",
+      "roleWeights": [
+        0.86,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.75,
+        0.4,
+        0.59,
+        0.64,
+        0.7
+      ],
+      "damageType": "AP",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 11,
+      "name": "Brand",
+      "roleWeights": [
+        0.0,
+        0.72,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.85,
+        0.5,
+        0.67,
+        0.76,
+        0.8
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 12,
+      "name": "Braum",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.86,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.35,
+        0.6,
+        0.75,
+        0.4,
+        0.3
+      ],
+      "damageType": "AD",
+      "tags": [
+        "engage",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 13,
+      "name": "Caitlyn",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.72,
+        0.0
+      ],
+      "macroProfile": [
+        0.45,
+        0.7,
+        0.83,
+        0.52,
+        0.4
+      ],
+      "damageType": "AP",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 14,
+      "name": "Camille",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.86
+      ],
+      "macroProfile": [
+        0.55,
+        0.8,
+        0.35,
+        0.64,
+        0.5
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 15,
+      "name": "Corki",
+      "roleWeights": [
+        0.93,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.65,
+        0.4,
+        0.43,
+        0.76,
+        0.6
+      ],
+      "damageType": "AD",
+      "tags": [
+        "control",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 16,
+      "name": "Darius",
+      "roleWeights": [
+        0.0,
+        0.79,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.75,
+        0.5,
+        0.51,
+        0.4,
+        0.7
+      ],
+      "damageType": "AP",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 17,
+      "name": "Diana",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.93,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.85,
+        0.6,
+        0.59,
+        0.52,
+        0.8
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 18,
+      "name": "Draven",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.79,
+        0.0
+      ],
+      "macroProfile": [
+        0.35,
+        0.7,
+        0.67,
+        0.64,
+        0.3
+      ],
+      "damageType": "AD",
+      "tags": [
+        "engage",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 19,
+      "name": "Elise",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.93
+      ],
+      "macroProfile": [
+        0.45,
+        0.8,
+        0.75,
+        0.76,
+        0.4
+      ],
+      "damageType": "AP",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 20,
+      "name": "Ezreal",
+      "roleWeights": [
+        0.72,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.55,
+        0.4,
+        0.83,
+        0.4,
+        0.5
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 21,
+      "name": "Fiora",
+      "roleWeights": [
+        0.0,
+        0.86,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.65,
+        0.5,
+        0.35,
+        0.52,
+        0.6
+      ],
+      "damageType": "AD",
+      "tags": [
+        "control",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 22,
+      "name": "Galio",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.72,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.75,
+        0.6,
+        0.43,
+        0.64,
+        0.7
+      ],
+      "damageType": "AP",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 23,
+      "name": "Gnar",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.86,
+        0.0
+      ],
+      "macroProfile": [
+        0.85,
+        0.7,
+        0.51,
+        0.76,
+        0.8
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 24,
+      "name": "Gragas",
+      "roleWeights": [
+        0.72,
+        0.79,
+        0.0,
+        0.0,
+        0.72
+      ],
+      "macroProfile": [
+        0.35,
+        0.8,
+        0.59,
+        0.4,
+        0.3
+      ],
+      "damageType": "AD",
+      "tags": [
+        "engage",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 25,
+      "name": "Hwei",
+      "roleWeights": [
+        0.79,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.45,
+        0.4,
+        0.67,
+        0.52,
+        0.4
+      ],
+      "damageType": "AP",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 26,
+      "name": "JarvanIV",
+      "roleWeights": [
+        0.0,
+        0.93,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.55,
+        0.5,
+        0.75,
+        0.64,
+        0.5
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 27,
+      "name": "Jax",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.79,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.65,
+        0.6,
+        0.83,
+        0.76,
+        0.6
+      ],
+      "damageType": "AD",
+      "tags": [
+        "control",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 28,
+      "name": "Jayce",
+      "roleWeights": [
+        0.72,
+        0.0,
+        0.86,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.75,
+        0.7,
+        0.35,
+        0.4,
+        0.7
+      ],
+      "damageType": "AP",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 29,
+      "name": "Jhin",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.79
+      ],
+      "macroProfile": [
+        0.85,
+        0.8,
+        0.43,
+        0.52,
+        0.8
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 30,
+      "name": "Jinx",
+      "roleWeights": [
+        0.86,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.35,
+        0.4,
+        0.51,
+        0.64,
+        0.3
+      ],
+      "damageType": "AD",
+      "tags": [
+        "engage",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 31,
+      "name": "KaiSa",
+      "roleWeights": [
+        0.0,
+        0.72,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.45,
+        0.5,
+        0.59,
+        0.76,
+        0.4
+      ],
+      "damageType": "AP",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 32,
+      "name": "Kalista",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.86,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.55,
+        0.6,
+        0.67,
+        0.4,
+        0.5
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 33,
+      "name": "Karthus",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.72,
+        0.0
+      ],
+      "macroProfile": [
+        0.65,
+        0.7,
+        0.75,
+        0.52,
+        0.6
+      ],
+      "damageType": "AD",
+      "tags": [
+        "control",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 34,
+      "name": "Kaisa",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.86
+      ],
+      "macroProfile": [
+        0.75,
+        0.8,
+        0.83,
+        0.64,
+        0.7
+      ],
+      "damageType": "AP",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 35,
+      "name": "Kennen",
+      "roleWeights": [
+        0.93,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.85,
+        0.4,
+        0.35,
+        0.76,
+        0.8
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 36,
+      "name": "KhaZix",
+      "roleWeights": [
+        0.0,
+        0.79,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.35,
+        0.5,
+        0.43,
+        0.4,
+        0.3
+      ],
+      "damageType": "AD",
+      "tags": [
+        "engage",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 37,
+      "name": "KogMaw",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.93,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.45,
+        0.6,
+        0.51,
+        0.52,
+        0.4
+      ],
+      "damageType": "AP",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 38,
+      "name": "LeeSin",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.79,
+        0.0
+      ],
+      "macroProfile": [
+        0.55,
+        0.7,
+        0.59,
+        0.64,
+        0.5
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 39,
+      "name": "Leona",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.93
+      ],
+      "macroProfile": [
+        0.65,
+        0.8,
+        0.67,
+        0.76,
+        0.6
+      ],
+      "damageType": "AD",
+      "tags": [
+        "control",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 40,
+      "name": "Lillia",
+      "roleWeights": [
+        0.72,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.75,
+        0.4,
+        0.75,
+        0.4,
+        0.7
+      ],
+      "damageType": "AP",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 41,
+      "name": "Lucian",
+      "roleWeights": [
+        0.0,
+        0.86,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.85,
+        0.5,
+        0.83,
+        0.52,
+        0.8
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 42,
+      "name": "Lulu",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.72,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.35,
+        0.6,
+        0.35,
+        0.64,
+        0.3
+      ],
+      "damageType": "AD",
+      "tags": [
+        "engage",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 43,
+      "name": "Maokai",
+      "roleWeights": [
+        0.93,
+        0.72,
+        0.0,
+        0.0,
+        0.93
+      ],
+      "macroProfile": [
+        0.45,
+        0.7,
+        0.43,
+        0.76,
+        0.4
+      ],
+      "damageType": "AP",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 44,
+      "name": "MissFortune",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.72
+      ],
+      "macroProfile": [
+        0.55,
+        0.8,
+        0.51,
+        0.4,
+        0.5
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 45,
+      "name": "Nautilus",
+      "roleWeights": [
+        0.79,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.65,
+        0.4,
+        0.59,
+        0.52,
+        0.6
+      ],
+      "damageType": "AD",
+      "tags": [
+        "control",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 46,
+      "name": "Neeko",
+      "roleWeights": [
+        0.86,
+        0.0,
+        0.72,
+        0.0,
+        0.86
+      ],
+      "macroProfile": [
+        0.75,
+        0.5,
+        0.67,
+        0.64,
+        0.7
+      ],
+      "damageType": "AP",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 47,
+      "name": "Nidalee",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.79,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.85,
+        0.6,
+        0.75,
+        0.76,
+        0.8
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 48,
+      "name": "Olaf",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.93,
+        0.0
+      ],
+      "macroProfile": [
+        0.35,
+        0.7,
+        0.83,
+        0.4,
+        0.3
+      ],
+      "damageType": "AD",
+      "tags": [
+        "engage",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 49,
+      "name": "Orianna",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.79
+      ],
+      "macroProfile": [
+        0.45,
+        0.8,
+        0.35,
+        0.52,
+        0.4
+      ],
+      "damageType": "AP",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 50,
+      "name": "Poppy",
+      "roleWeights": [
+        0.86,
+        0.93,
+        0.0,
+        0.0,
+        0.86
+      ],
+      "macroProfile": [
+        0.55,
+        0.4,
+        0.43,
+        0.64,
+        0.5
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 51,
+      "name": "Rell",
+      "roleWeights": [
+        0.0,
+        0.72,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.65,
+        0.5,
+        0.51,
+        0.76,
+        0.6
+      ],
+      "damageType": "AD",
+      "tags": [
+        "control",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 52,
+      "name": "Renekton",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.86,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.75,
+        0.6,
+        0.59,
+        0.4,
+        0.7
+      ],
+      "damageType": "AP",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 53,
+      "name": "Rumble",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.72,
+        0.0
+      ],
+      "macroProfile": [
+        0.85,
+        0.7,
+        0.67,
+        0.52,
+        0.8
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 54,
+      "name": "Sejuani",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.86
+      ],
+      "macroProfile": [
+        0.35,
+        0.8,
+        0.75,
+        0.64,
+        0.3
+      ],
+      "damageType": "AD",
+      "tags": [
+        "engage",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 55,
+      "name": "Senna",
+      "roleWeights": [
+        0.93,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.45,
+        0.4,
+        0.83,
+        0.76,
+        0.4
+      ],
+      "damageType": "AP",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 56,
+      "name": "Sivir",
+      "roleWeights": [
+        0.0,
+        0.79,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.55,
+        0.5,
+        0.35,
+        0.4,
+        0.5
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 57,
+      "name": "Syndra",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.93,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.65,
+        0.6,
+        0.43,
+        0.52,
+        0.6
+      ],
+      "damageType": "AD",
+      "tags": [
+        "control",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 58,
+      "name": "Taliyah",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.79,
+        0.0
+      ],
+      "macroProfile": [
+        0.75,
+        0.7,
+        0.51,
+        0.64,
+        0.7
+      ],
+      "damageType": "AP",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 59,
+      "name": "Thresh",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.93
+      ],
+      "macroProfile": [
+        0.85,
+        0.8,
+        0.59,
+        0.76,
+        0.8
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 60,
+      "name": "Tristana",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.86,
+        0.93,
+        0.0
+      ],
+      "macroProfile": [
+        0.35,
+        0.4,
+        0.67,
+        0.4,
+        0.3
+      ],
+      "damageType": "AD",
+      "tags": [
+        "engage",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    },
+    {
+      "id": 61,
+      "name": "Varus",
+      "roleWeights": [
+        0.0,
+        0.86,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.45,
+        0.5,
+        0.75,
+        0.52,
+        0.4
+      ],
+      "damageType": "AP",
+      "tags": [
+        "control",
+        "scaling"
+      ],
+      "archetypeColor": "#ef476f"
+    },
+    {
+      "id": 62,
+      "name": "Vi",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.72,
+        0.0,
+        0.0
+      ],
+      "macroProfile": [
+        0.55,
+        0.6,
+        0.83,
+        0.64,
+        0.5
+      ],
+      "damageType": "MIXED",
+      "tags": [
+        "engage",
+        "scaling"
+      ],
+      "archetypeColor": "#f59e0b"
+    },
+    {
+      "id": 63,
+      "name": "Viktor",
+      "roleWeights": [
+        0.0,
+        0.0,
+        0.0,
+        0.86,
+        0.0
+      ],
+      "macroProfile": [
+        0.65,
+        0.7,
+        0.35,
+        0.76,
+        0.6
+      ],
+      "damageType": "AD",
+      "tags": [
+        "control",
+        "early"
+      ],
+      "archetypeColor": "#00aeef"
+    }
+  ],
+  "synergies": [
+    [
+      0,
+      11,
+      0.3
+    ],
+    [
+      1,
+      9,
+      0.2
+    ],
+    [
+      4,
+      12,
+      0.25
+    ],
+    [
+      20,
+      30,
+      0.3
+    ]
+  ],
+  "counters": [
+    [
+      0,
+      8,
+      0.2
+    ],
+    [
+      10,
+      17,
+      0.18
+    ],
+    [
+      42,
+      35,
+      0.2
+    ]
+  ],
+  "teams": [
+    {
+      "id": "c9",
+      "name": "Cloud9 Kia",
+      "macroVector": [
+        0.78,
+        0.68,
+        0.79,
+        0.75,
+        0.55
+      ],
+      "sampleSize": 0,
+      "playerWeights": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "scout": {
+        "tau": 0.24,
+        "lambdaScout": 0.2
+      }
+    },
+    {
+      "id": "fq",
+      "name": "FlyQuest",
+      "macroVector": [
+        0.72,
+        0.82,
+        0.7,
+        0.8,
+        0.48
+      ],
+      "sampleSize": 0,
+      "playerWeights": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "scout": {
+        "tau": 0.24,
+        "lambdaScout": 0.2
+      }
+    },
+    {
+      "id": "tl",
+      "name": "Team Liquid",
+      "macroVector": [
+        0.64,
+        0.73,
+        0.82,
+        0.78,
+        0.57
+      ],
+      "sampleSize": 0,
+      "playerWeights": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "scout": {
+        "tau": 0.24,
+        "lambdaScout": 0.2
+      }
+    },
+    {
+      "id": "g2",
+      "name": "G2 Esports",
+      "macroVector": [
+        0.82,
+        0.77,
+        0.72,
+        0.72,
+        0.7
+      ],
+      "sampleSize": 0,
+      "playerWeights": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "scout": {
+        "tau": 0.24,
+        "lambdaScout": 0.2
+      }
+    },
+    {
+      "id": "t1",
+      "name": "T1",
+      "macroVector": [
+        0.8,
+        0.8,
+        0.84,
+        0.82,
+        0.66
+      ],
+      "sampleSize": 0,
+      "playerWeights": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "scout": {
+        "tau": 0.24,
+        "lambdaScout": 0.2
+      }
+    },
+    {
+      "id": "blg",
+      "name": "Bilibili Gaming",
+      "macroVector": [
+        0.86,
+        0.78,
+        0.8,
+        0.75,
+        0.62
+      ],
+      "sampleSize": 0,
+      "playerWeights": [
+        [],
+        [],
+        [],
+        [],
+        []
+      ],
+      "scout": {
+        "tau": 0.24,
+        "lambdaScout": 0.2
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "c9-fq-bo5-g2-pool-collapse",
+      "name": "C9 vs FlyQuest - Bo5 Game 2 Mid Pool Collapse",
+      "bestOf": 5,
+      "game": 2,
+      "blueTeam": "c9",
+      "redTeam": "fq",
+      "score": [
+        1,
+        0
+      ],
+      "blue": [],
+      "red": [],
+      "banned": [],
+      "locked": [
+        8,
+        3,
+        4,
+        2,
+        15,
+        25,
+        49,
+        57,
+        58,
+        63
+      ],
+      "turn": 0
+    },
+    {
+      "id": "c9-tl-bo3-flex-trap",
+      "name": "C9 vs Team Liquid - Bo3 Game 1 Flex Trap",
+      "bestOf": 3,
+      "game": 1,
+      "blueTeam": "c9",
+      "redTeam": "tl",
+      "score": [
+        0,
+        0
+      ],
+      "blue": [
+        28,
+        50
+      ],
+      "red": [
+        38,
+        30
+      ],
+      "banned": [],
+      "locked": [],
+      "turn": 10
+    }
+  ]
+}

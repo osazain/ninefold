@@ -1,0 +1,1 @@
+<component name="ProjectRunConfigurationManager"><configuration default="false" name="Python GRID Pipeline" type="PythonConfigurationType" factoryName="Python"><module name="cloud9-jetbrains-2027"/><option name="SCRIPT_NAME" value="$PROJECT_DIR$/python/grid_ingest.py"/><option name="PARAMETERS" value="--validate-bundle src/data/baseline_bundle.json"/></configuration></component>
