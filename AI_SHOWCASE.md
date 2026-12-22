@@ -1,15 +1,10 @@
-# AI-Powered Workflow Story
+# JetBrains evidence checklist
 
-## Project
+No IDE or Junie session is claimed yet.
 
-NINEFOLD combines a deterministic draft engine with a browser-based scouting console. This section must be completed from the entrant's actual JetBrains workflow.
-
-## Workflow evidence
-
-- IDE and version: [OSA: VERIFY / INSERT YOUR JETBRAINS SESSION EVIDENCE]
-- Junie or Air session: [OSA: VERIFY / INSERT YOUR JETBRAINS SESSION EVIDENCE]
-- Task delegated to the tool: [OSA: VERIFY / INSERT YOUR JETBRAINS SESSION EVIDENCE]
-- Human review and corrections: [OSA: VERIFY / INSERT YOUR JETBRAINS SESSION EVIDENCE]
-- Screenshots and timing observations: [OSA: VERIFY / INSERT YOUR JETBRAINS SESSION EVIDENCE]
-
-Do not describe a tool session, screenshot, benchmark, or result that was not directly observed.
+- [ ] Open this checkout in a real JetBrains IDE. Record product, version and commit.
+- [ ] Ask Junie to inspect the mirrored valuation test and explain the macro term.
+- [ ] Save the actual prompt, response, diff and elapsed time.
+- [ ] Review the suggested change. Record what you corrected or declined and why.
+- [ ] Run the tests in the IDE and capture the results and draft UI with secrets hidden.
+- [ ] Link the evidence and describe only the workflow you actually completed.

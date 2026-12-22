@@ -1,13 +1,17 @@
 export type Mask=bigint;
 import {DraftMasks,State} from "./types";
 export const emptyMask=():Mask=>0n;
-export const hasBit=(m:Mask,i:number):boolean=>i>=0&&i<128&&(m&(1n<<BigInt(i)))!==0n;
-export const withBit=(m:Mask,i:number):Mask=>m|(1n<<BigInt(i));
-export const withoutBit=(m:Mask,i:number):Mask=>m&~(1n<<BigInt(i));
+function index(i:number){
+  if(!Number.isInteger(i)||i<0||i>=128)throw new RangeError("Expected bit index 0..127");
+  return BigInt(i);
+}
+export const hasBit=(m:Mask,i:number):boolean=>Number.isInteger(i)&&i>=0&&i<128&&(m&(1n<<BigInt(i)))!==0n;
+export const withBit=(m:Mask,i:number):Mask=>m|(1n<<index(i));
+export const withoutBit=(m:Mask,i:number):Mask=>m&~(1n<<index(i));
 export const orMask=(a:Mask,b:Mask):Mask=>a|b;
 export const andMask=(a:Mask,b:Mask):Mask=>a&b;
-export const popcount=(m:Mask):number=>{let n=0;while(m){m&=m-1n;n++;}return n;};
-export function forEachBit(m:Mask,cb:(i:number)=>void){let i=0;while(m){if(m&1n)cb(i);m>>=1n;i++;}}
+export const popcount=(m:Mask):number=>{if(m<0n)throw new RangeError("Negative mask");let n=0;while(m){m&=m-1n;n++;}return n;};
+export function forEachBit(m:Mask,cb:(i:number)=>void){if(m<0n)throw new RangeError("Negative mask");let i=0;while(m){if(m&1n)cb(i);m>>=1n;i++;}}
 export const maskFromIds=(ids:number[]):Mask=>ids.reduce((mask,id)=>withBit(mask,id),0n);
 export const masksFromState=(state:State):DraftMasks=>state.masks??{
   blue:maskFromIds(state.blue),red:maskFromIds(state.red),banned:maskFromIds(state.banned),locked:maskFromIds(state.locked),

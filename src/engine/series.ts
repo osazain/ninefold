@@ -1,4 +1,4 @@
-import {DRAFT_ORDER} from "../data/draftOrder";
+import {DRAFT_ORDER,draftOrder} from "../data/draftOrder";
 import {roleDp} from "./roleDp";
 import {Champion,State} from "./types";
 
@@ -7,7 +7,7 @@ export type SeriesScore={blue:number;red:number};
 export function getDraftSlots(state:State,champions:Champion[]):DraftSlot[]{
   const counts={blue:{PICK:0,BAN:0},red:{PICK:0,BAN:0}};
   const blueRoles=roleDp(state.blue,champions).bestAssignment,redRoles=roleDp(state.red,champions).bestAssignment;
-  return DRAFT_ORDER.map((step,index)=>{
+  return draftOrder(state.redFirst).map((step,index)=>{
     const side=step.startsWith("B")?"blue":"red",kind=step.endsWith("BAN")?"BAN":"PICK",position=counts[side][kind]++;
     const picks=side==="blue"?state.blue:state.red,bans=side==="blue"?state.blueBans:state.redBans;
     return {index,side,kind,position,champion:kind==="PICK"?(picks[position]??null):(bans?.[position]??null),active:index===state.turn,

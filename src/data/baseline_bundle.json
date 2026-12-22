@@ -47,7 +47,7 @@
         0.52,
         0.4
       ],
-      "damageType": "AP",
+      "damageType": "AD",
       "tags": [
         "control",
         "scaling"
@@ -71,7 +71,7 @@
         0.64,
         0.5
       ],
-      "damageType": "MIXED",
+      "damageType": "AP",
       "tags": [
         "engage",
         "scaling"
@@ -95,7 +95,7 @@
         0.76,
         0.6
       ],
-      "damageType": "AD",
+      "damageType": "AP",
       "tags": [
         "control",
         "early"
@@ -143,7 +143,7 @@
         0.52,
         0.8
       ],
-      "damageType": "MIXED",
+      "damageType": "AP",
       "tags": [
         "control",
         "scaling"
@@ -191,7 +191,7 @@
         0.76,
         0.4
       ],
-      "damageType": "AP",
+      "damageType": "AD",
       "tags": [
         "control",
         "scaling"
@@ -215,7 +215,7 @@
         0.4,
         0.5
       ],
-      "damageType": "MIXED",
+      "damageType": "AP",
       "tags": [
         "engage",
         "scaling"
@@ -239,7 +239,7 @@
         0.52,
         0.6
       ],
-      "damageType": "AD",
+      "damageType": "AP",
       "tags": [
         "control",
         "early"
@@ -287,7 +287,7 @@
         0.76,
         0.8
       ],
-      "damageType": "MIXED",
+      "damageType": "AP",
       "tags": [
         "control",
         "scaling"
@@ -311,7 +311,7 @@
         0.4,
         0.3
       ],
-      "damageType": "AD",
+      "damageType": "AP",
       "tags": [
         "engage",
         "early"
@@ -335,7 +335,7 @@
         0.52,
         0.4
       ],
-      "damageType": "AP",
+      "damageType": "AD",
       "tags": [
         "control",
         "scaling"
@@ -359,7 +359,7 @@
         0.64,
         0.5
       ],
-      "damageType": "MIXED",
+      "damageType": "AD",
       "tags": [
         "engage",
         "scaling"
@@ -407,7 +407,7 @@
         0.4,
         0.7
       ],
-      "damageType": "AP",
+      "damageType": "AD",
       "tags": [
         "engage",
         "scaling"
@@ -431,7 +431,7 @@
         0.52,
         0.8
       ],
-      "damageType": "MIXED",
+      "damageType": "AP",
       "tags": [
         "control",
         "scaling"
@@ -503,7 +503,7 @@
         0.4,
         0.5
       ],
-      "damageType": "MIXED",
+      "damageType": "AD",
       "tags": [
         "engage",
         "scaling"
@@ -575,7 +575,7 @@
         0.76,
         0.8
       ],
-      "damageType": "MIXED",
+      "damageType": "AD",
       "tags": [
         "control",
         "scaling"
@@ -599,7 +599,7 @@
         0.4,
         0.3
       ],
-      "damageType": "AD",
+      "damageType": "AP",
       "tags": [
         "engage",
         "early"
@@ -647,7 +647,7 @@
         0.64,
         0.5
       ],
-      "damageType": "MIXED",
+      "damageType": "AD",
       "tags": [
         "engage",
         "scaling"
@@ -671,7 +671,7 @@
         0.76,
         0.6
       ],
-      "damageType": "AD",
+      "damageType": "MIXED",
       "tags": [
         "control",
         "early"
@@ -695,7 +695,7 @@
         0.4,
         0.7
       ],
-      "damageType": "AP",
+      "damageType": "AD",
       "tags": [
         "engage",
         "scaling"
@@ -719,7 +719,7 @@
         0.52,
         0.8
       ],
-      "damageType": "MIXED",
+      "damageType": "AD",
       "tags": [
         "control",
         "scaling"
@@ -767,7 +767,7 @@
         0.76,
         0.4
       ],
-      "damageType": "AP",
+      "damageType": "MIXED",
       "tags": [
         "control",
         "scaling"
@@ -791,7 +791,7 @@
         0.4,
         0.5
       ],
-      "damageType": "MIXED",
+      "damageType": "AD",
       "tags": [
         "engage",
         "scaling"
@@ -815,7 +815,7 @@
         0.52,
         0.6
       ],
-      "damageType": "AD",
+      "damageType": "AP",
       "tags": [
         "control",
         "early"
@@ -839,7 +839,7 @@
         0.64,
         0.7
       ],
-      "damageType": "AP",
+      "damageType": "MIXED",
       "tags": [
         "engage",
         "scaling"
@@ -863,7 +863,7 @@
         0.76,
         0.8
       ],
-      "damageType": "MIXED",
+      "damageType": "AP",
       "tags": [
         "control",
         "scaling"
@@ -911,7 +911,7 @@
         0.52,
         0.4
       ],
-      "damageType": "AP",
+      "damageType": "MIXED",
       "tags": [
         "control",
         "scaling"
@@ -935,7 +935,7 @@
         0.64,
         0.5
       ],
-      "damageType": "MIXED",
+      "damageType": "AD",
       "tags": [
         "engage",
         "scaling"
@@ -959,7 +959,7 @@
         0.76,
         0.6
       ],
-      "damageType": "AD",
+      "damageType": "AP",
       "tags": [
         "control",
         "early"
@@ -1007,7 +1007,7 @@
         0.52,
         0.8
       ],
-      "damageType": "MIXED",
+      "damageType": "AD",
       "tags": [
         "control",
         "scaling"
@@ -1031,7 +1031,7 @@
         0.64,
         0.3
       ],
-      "damageType": "AD",
+      "damageType": "AP",
       "tags": [
         "engage",
         "early"
@@ -1079,7 +1079,7 @@
         0.4,
         0.5
       ],
-      "damageType": "MIXED",
+      "damageType": "AD",
       "tags": [
         "engage",
         "scaling"
@@ -1103,7 +1103,7 @@
         0.52,
         0.6
       ],
-      "damageType": "AD",
+      "damageType": "AP",
       "tags": [
         "control",
         "early"
@@ -1151,7 +1151,7 @@
         0.76,
         0.8
       ],
-      "damageType": "MIXED",
+      "damageType": "AP",
       "tags": [
         "control",
         "scaling"
@@ -1223,7 +1223,7 @@
         0.64,
         0.5
       ],
-      "damageType": "MIXED",
+      "damageType": "AD",
       "tags": [
         "engage",
         "scaling"
@@ -1247,7 +1247,7 @@
         0.76,
         0.6
       ],
-      "damageType": "AD",
+      "damageType": "AP",
       "tags": [
         "control",
         "early"
@@ -1271,7 +1271,7 @@
         0.4,
         0.7
       ],
-      "damageType": "AP",
+      "damageType": "AD",
       "tags": [
         "engage",
         "scaling"
@@ -1295,7 +1295,7 @@
         0.52,
         0.8
       ],
-      "damageType": "MIXED",
+      "damageType": "AP",
       "tags": [
         "control",
         "scaling"
@@ -1319,7 +1319,7 @@
         0.64,
         0.3
       ],
-      "damageType": "AD",
+      "damageType": "AP",
       "tags": [
         "engage",
         "early"
@@ -1343,7 +1343,7 @@
         0.76,
         0.4
       ],
-      "damageType": "AP",
+      "damageType": "AD",
       "tags": [
         "control",
         "scaling"
@@ -1367,7 +1367,7 @@
         0.4,
         0.5
       ],
-      "damageType": "MIXED",
+      "damageType": "AD",
       "tags": [
         "engage",
         "scaling"
@@ -1391,7 +1391,7 @@
         0.52,
         0.6
       ],
-      "damageType": "AD",
+      "damageType": "AP",
       "tags": [
         "control",
         "early"
@@ -1439,7 +1439,7 @@
         0.76,
         0.8
       ],
-      "damageType": "MIXED",
+      "damageType": "AP",
       "tags": [
         "control",
         "scaling"
@@ -1487,7 +1487,7 @@
         0.52,
         0.4
       ],
-      "damageType": "AP",
+      "damageType": "MIXED",
       "tags": [
         "control",
         "scaling"
@@ -1511,7 +1511,7 @@
         0.64,
         0.5
       ],
-      "damageType": "MIXED",
+      "damageType": "AD",
       "tags": [
         "engage",
         "scaling"
@@ -1535,7 +1535,7 @@
         0.76,
         0.6
       ],
-      "damageType": "AD",
+      "damageType": "AP",
       "tags": [
         "control",
         "early"

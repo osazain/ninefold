@@ -8,6 +8,7 @@ export function seriesWinProb(wB:number,wR:number,bestOf:3|5,p:number,futureShif
 }
 
 export function seriesWinProbSchedule(wB:number,wR:number,needed:number,probabilities:number[]):number {
+  if(probabilities.some(p=>!Number.isFinite(p)||p<0||p>1))throw new RangeError("Invalid probability");
   const memo=new Map<string,number>();
   function visit(b:number,r:number,g:number):number {
     if(b>=needed)return 1;
@@ -23,13 +24,7 @@ export function seriesWinProbSchedule(wB:number,wR:number,needed:number,probabil
 }
 
 type Lineup={ids:number[];score:number};
-const lineupCache=new Map<string,Lineup>();
-
 function bestLineup(available:number[],team:Team,champions:Champion[]):Lineup {
-  const roleSignature=available.map(id=>champions[id]?.roleWeights.join(",")??"").join(";");
-  const proficiencySignature=team.playerWeights.map(row=>row.join(",")).join("/");
-  const key=team.id+":"+available.join(",")+":"+roleSignature+":"+proficiencySignature;
-  const cached=lineupCache.get(key);if(cached)return cached;
   const dp:Array<Lineup|undefined>=Array(32);dp[0]={ids:[],score:0};
   for(const id of available){
     const champion=champions[id];if(!champion)continue;
@@ -39,15 +34,13 @@ function bestLineup(available:number[],team:Team,champions:Champion[]):Lineup {
       for(let role=0;role<5;role++){
         if(mask&(1<<role))continue;
         const weight=(champion.roleWeights[role]??0)*(team.playerWeights[role]?.[id]??1);
-        if(weight<=0)continue;
+        if(!Number.isFinite(weight)||weight<=0)continue;
         const next=mask|(1<<role),score=row.score+Math.log(weight),old=dp[next];
         if(!old||score>old.score)dp[next]={ids:[...row.ids,id],score};
       }
     }
   }
   const value=dp[31]??{ids:[],score:-3.5};
-  if(lineupCache.size>12000)lineupCache.clear();
-  lineupCache.set(key,value);
   return value;
 }
 
@@ -91,7 +84,7 @@ export function fearlessDepletionOracle(winsBlue:number,winsRed:number,bestOf:3|
     const chosen:number[]=[];
     function assign(role:number,score:number){
       if(role===5){const lineupMask=chosen.reduce((m,id)=>m|(1n<<BigInt(id)),0n),k=lineupMask.toString(),old=out.get(k);if(!old||score>old.score)out.set(k,{ids:chosen.slice(),score});return;}
-      for(const id of ids){if(chosen.includes(id))continue;const champ=champions[id],w=(champ?.roleWeights[role]??0)*(team.playerWeights[role]?.[id]??1);if(w<=0)continue;chosen.push(id);assign(role+1,score+Math.log(w));chosen.pop();}
+      for(const id of ids){if(chosen.includes(id))continue;const champ=champions[id],w=(champ?.roleWeights[role]??0)*(team.playerWeights[role]?.[id]??1);if(!Number.isFinite(w)||w<=0)continue;chosen.push(id);assign(role+1,score+Math.log(w));chosen.pop();}
     }
     assign(0,0);const result=[...out.values()];
     if(result.length>64)throw new RangeError("Exact offline oracle is limited to 64 legal lineups per team and state");
@@ -117,10 +110,18 @@ export function fearlessDepletionOracle(winsBlue:number,winsRed:number,bestOf:3|
 export function computeFearlessBurnDelta(champIdx:number,unlockedMask:number[],rosterBlue:Team,rosterRed:Team,
   champions:Champion[],remainingFutureGames:number):BurnDelta {
   if(remainingFutureGames<=0)return {netDelta:0,oppCliffVictimRole:-1,oppCliffMagnitude:0,selfCostMagnitude:0};
-  const weights=[.5,.3,.2],after=unlockedMask.filter(id=>id!==champIdx),impact=champions[champIdx];
-  const strength=(pool:number[],role:number,team:Team)=>{const scores=pool.map(id=>(champions[id]?.roleWeights[role]??0)*(team.playerWeights[role]?.[id]??1)).filter(x=>x>0).sort((a,b)=>b-a).slice(0,3);return scores.reduce((sum,x,i)=>sum+x*weights[i]!,0)+weights.slice(scores.length).reduce((sum,w)=>sum+w*.25,0);};
+  const impact=champions[champIdx];
+  const strength=(pool:number[],role:number,team:Team,exclude=-1)=>{
+    let a=0,b=0,c=0;
+    for(const id of pool){
+      if(id===exclude)continue;
+      const w=(champions[id]?.roleWeights[role]??0)*(team.playerWeights[role]?.[id]??1);
+      if(w>a){c=b;b=a;a=w;}else if(w>b){c=b;b=w;}else if(w>c)c=w;
+    }
+    return .5*(a||.25)+.3*(b||.25)+.2*(c||.25);
+  };
   let oppDrop=0,selfDrop=0,oppRole=-1,biggest=0;
-  for(let role=0;role<5;role++){const impactWeight=impact?.roleWeights[role]??0;if(impactWeight<=0)continue;const red=Math.max(0,strength(unlockedMask,role,rosterRed)-strength(after,role,rosterRed))*impactWeight,blue=Math.max(0,strength(unlockedMask,role,rosterBlue)-strength(after,role,rosterBlue))*impactWeight;oppDrop+=red;selfDrop+=blue;if(red>biggest){biggest=red;oppRole=role;}}
+  for(let role=0;role<5;role++){const impactWeight=impact?.roleWeights[role]??0;if(impactWeight<=0)continue;const red=Math.max(0,strength(unlockedMask,role,rosterRed)-strength(unlockedMask,role,rosterRed,champIdx))*impactWeight,blue=Math.max(0,strength(unlockedMask,role,rosterBlue)-strength(unlockedMask,role,rosterBlue,champIdx))*impactWeight;oppDrop+=red;selfDrop+=blue;if(red>biggest){biggest=red;oppRole=role;}}
   const scale=Math.min(remainingFutureGames,2)*.08;
-  return {netDelta:(oppDrop-selfDrop)*scale,oppCliffVictimRole:oppRole,oppCliffMagnitude:oppDrop*scale,selfCostMagnitude:selfDrop*scale};
+  return {netDelta:(oppDrop-selfDrop)*scale,oppCliffVictimRole:oppRole,oppCliffMagnitude:biggest*scale,selfCostMagnitude:selfDrop*scale};
 }
